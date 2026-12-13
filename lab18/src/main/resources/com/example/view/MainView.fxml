@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.view.MainView" spacing="8" prefWidth="480" prefHeight="480">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+    <Label text="Список пользователей" />
+    <ListView fx:id="userListView" VBox.vgrow="ALWAYS" />
+    <HBox spacing="8">
+        <TextField fx:id="nameField" promptText="Имя" HBox.hgrow="ALWAYS" />
+        <TextField fx:id="emailField" promptText="Email" HBox.hgrow="ALWAYS" />
+        <Button text="Добавить" onAction="#onAddClicked" />
+    </HBox>
+    <HBox spacing="8">
+        <Button text="Импортировать из JSON" onAction="#onImportClicked" />
+        <Button text="Экспортировать в JSON" onAction="#onExportClicked" />
+    </HBox>
+</VBox>
